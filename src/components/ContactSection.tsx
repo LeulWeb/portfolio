@@ -29,7 +29,7 @@ export const ContactSection = () => {
             <div className="grid grid-cols-1   md:grid-cols-2 p-4 py-6">
               {/* mail */}
               <a
-                href="mailto:leulwebsdev@gmail.com"
+                href="mailto:leulwebshet21@gmail.com"
                 target="_blank"
                 className="flex"
               >
@@ -39,7 +39,7 @@ export const ContactSection = () => {
 
                 <div>
                   <h2 className="mt-4 text-base font-medium text-white ">
-                    leulwebsdev@gmail.com
+                    leulwebshet21@gmail.com
                   </h2>
                   <p className="mt-2 text-sm text-gray-500 ">
                     I alway check my email

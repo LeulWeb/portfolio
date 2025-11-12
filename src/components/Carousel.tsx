@@ -16,6 +16,8 @@ import logo from '../assets/projects/logo.jpg'
 import rensys from '../assets/projects/rensys.jpg'
 import tcu from '../assets/projects/tcu.jpg'
 import yess from '../assets/projects/yess.jpg'
+import yeroo from '../assets/yeroo.png'
+import crm from '../assets/crm.png'
 
 import { TypographySmall } from "./typography/TypographySmall";
 
@@ -137,6 +139,22 @@ type PostType = {
 };
 
 const posts: PostType[] = [
+  {
+    id: 0,
+    imgUrl: yeroo,
+    author: "IHope Solutions",
+    title: "Yeroo",
+    description:
+      "Yeroo is a modern load-boarding and freight-management platform that connects shippers, truck owners, and drivers. It streamlines load posting, driver assignment, real-time tracking, and secure payments, offering a smooth logistics experience. Built with Laravel, Flutter, React and Filament, Yeroo follows Clean Architecture and integrates Firebase notifications and Chapa payments for reliability and efficiency.",
+  },
+  {
+    id: 12,
+    imgUrl: crm,
+    author: "Freelance Client",
+    title: "Custom CRM",
+    description:
+      "CRM is a custom customer relationship management platform built to streamline client acquisition, communication, and data organization. It features company and prospect management, email tracking, contact timelines, and automated status workflows for sales teams. Developed with Spring Boot, Angular, and PostgreSQL, it follows Clean Architecture principles with Liquibase migrations, Keycloak for authentication, and Google Drive integration for document storage and retrieval.",
+  },
   {
     id: 1,
     imgUrl: tena_adam,
