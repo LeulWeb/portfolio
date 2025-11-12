@@ -14,12 +14,49 @@ import niimblr from "../assets/projects/niimblr.png"
 import cashier from "../assets/projects/cashier.png"
 import safari from "../assets/achivements/safari.png"
 import rensys from "../assets/projects/rensys.jpg"
+import yeroo from "../assets/yeroo.png"
+import ihope from "../assets/logo/ihope.webp"
 import { TypographyP } from "./typography/TypographyP";
 import { TypographyH4 } from "./typography/TypographyH4";
 
 
 export function TimelineSection() {
   const data = [
+    {
+      title: "I Hope Solutions",
+      logo: ihope,
+      content: (
+        <div>
+          <div className="grid grid-cols-1  md:grid-cols-2 gap-4">
+            <img
+              src={yeroo}
+              alt="hero template"
+              width={500}
+              height={500}
+              className="rounded-lg object-cover h-20 md:h-44 lg:h-60 w-full shadow-[0_0_24px_rgba(34,_42,_53,_0.06),_0_1px_1px_rgba(0,_0,_0,_0.05),_0_0_0_1px_rgba(34,_42,_53,_0.04),_0_0_4px_rgba(34,_42,_53,_0.08),_0_16px_68px_rgba(47,_48,_55,_0.05),_0_1px_0_rgba(255,_255,_255,_0.1)_inset]"
+            />
+            <div className="p-1 md:p-3">
+              <div className="text-gold w-full">
+                <TypographyH4>Backend & Mobile App Developer</TypographyH4>
+              </div>
+              <TypographyP>
+                Contributed to the development of Yeroo, a comprehensive load
+                board system, by working on both the backend (Laravel) and
+                mobile application (Flutter) components. Designed and
+                implemented scalable backend APIs, improved data handling
+                efficiency, and optimized mobile app performance for a seamless
+                user experience. Developed a Content Management System (CMS) for
+                the company’s internal website, enhancing content updates and
+                workflow automation. Collaborated with the design and frontend
+                teams to enhance the UI/UX of internal platforms such as CIDWork
+                and Learn.CIDWork.com, ensuring improved usability and modern
+                interface consistency.
+              </TypographyP>
+            </div>
+          </div>
+        </div>
+      ),
+    },
     {
       title: "True Culture University",
       logo: tcu_logo,
