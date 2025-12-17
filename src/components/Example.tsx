@@ -131,8 +131,8 @@ const ExampleFeature = ({ featureInView }: { featureInView: FeatureType }) => {
           <span className="text-green-300">$</span> Leul build awesome {" "}
           <span className="inline-block rounded bg-gold text-black px-1 font-semibold">
             "{featureInView.title}"
-          </span>{" "} 
-          
+          </span>{" "}
+
         </p>
       </div>
 
@@ -175,7 +175,7 @@ const features: FeatureType[] = [
   },
   {
     id: 3,
-    callout: "Laravel, Go",
+    callout: "Laravel, Spring Boot",
     title: "Backend",
     description:
       "I build high-performance cross-platform mobile apps with Flutter and Dart, dynamic front-end experiences using React, Next.js, React Query, and Redux Toolkit, and robust backends with Laravel and Node.js.",
